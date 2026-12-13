@@ -1,0 +1,37 @@
+voting-kakang-senduk/
+│
+├── config/
+│   └── koneksi.php
+│
+├── admin/
+│   ├── dashboard.php
+│   ├── kontestan.php
+│   ├── tambah-kontestan.php
+│   ├── edit-kontestan.php
+│   ├── pemilih.php
+│   ├── hasil-voting.php
+│   └── periode.php
+│
+├── assets/
+│   ├── css/
+│   ├── js/
+│   └── img/
+│
+├── uploads/
+│
+├── auth/
+│   ├── login.php
+│   ├── register.php
+│   └── logout.php
+│
+├── pages/
+│   ├── index.php
+│   ├── kontestan.php
+│   ├── detail-kontestan.php
+│   ├── voting.php
+│   └── klasemen.php
+│
+├── proses/
+│   └── simpan-voting.php
+│
+└── index.php
